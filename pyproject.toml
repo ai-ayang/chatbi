@@ -1,0 +1,23 @@
+[project]
+name = "chatbi-project"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "张博洋", email = "1215068309@qq.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "openai>=3.77.0",
+    "pymysql>=1.2.4",
+    "python-dotenv>=1.2.5",
+]
+
+[project.scripts]
+chatbi-project = "chatbi_project:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
+
+
